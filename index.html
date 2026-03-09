@@ -1,0 +1,548 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IB Distribution - Premium Wholesale</title>
+    <meta name="description"
+        content="City-wide distributor providing wholesale rates for Coca Cola, Qarshi, and Santex products.">
+    <!-- Google Fonts: Outfit -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="logo"><span>IB DISTRIBUTION</span></div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#products">Products</a></li>
+            <li><a href="#register">Retailer Registration</a></li>
+            <li><a href="#dashboard">Dashboard</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="burger" id="burger">
+            <div class="line1"></div>
+            <div class="line2"></div>
+            <div class="line3"></div>
+        </div>
+    </nav>
+
+    <!-- Main Content Container (for basic SPA behavior) -->
+    <main id="main-content">
+        <!-- Page 1: Homepage -->
+        <div id="page-home" class="page-section active">
+            <!-- Hero Section -->
+            <header class="hero" id="home">
+                <div class="hero-content">
+                    <h1>Your reliable <span>bulk supply</span> partner.</h1>
+                    <p>Get exclusive access to top brands in beverages and confectionery. Enjoy a seamless bulk ordering
+                        process, fast delivery, and dedicated support for your retail business.</p>
+                    <div class="hero-buttons">
+                        <a href="#register" class="cta-button primary" onclick="showPage('page-register')">Register Your
+                            Shop</a>
+                        <a href="#products" class="cta-button secondary" onclick="showPage('page-products')">Place Bulk
+                            Order</a>
+                    </div>
+                </div>
+                <div class="hero-shape"></div>
+            </header>
+
+            <!-- Founder Message, Coverage & Branches -->
+            <section class="about-section shadow-glass" style="margin: 2rem 5%; padding: 3rem;">
+                <div class="section-title">
+                    <h2>Our Legacy</h2>
+                </div>
+                <p
+                    style="text-align: center; max-width: 900px; margin: 0 auto; font-size: 1.1rem; color: var(--text-muted); line-height: 1.8;">
+                    Founded by <strong>Muhammad Bashir Khan</strong> in 1992, IB DISTRIBUTION began as an authorized
+                    distributor of Coca-Cola products. For over three decades, we have proudly served retailers across
+                    the city with reliable and efficient service. Over the past few years, we have expanded our
+                    distribution network to include products from leading brands like Qarshi and Santex. Our commitment
+                    to quality and strong retailer partnerships drives our vision to provide a complete supply chain
+                    solution to retailers throughout the city.
+                </p>
+                <div
+                    style="text-align: center; margin-top: 2rem; padding: 1rem; background: rgba(229, 9, 20, 0.1); border-radius: 10px; border: 1px solid var(--accent);">
+                    <h3 style="color: var(--accent); margin-bottom: 0.5rem;">Coverage Area</h3>
+                    <p style="color: var(--text-dark);">Now serving all retailers exclusively across the entire city!
+                    </p>
+                </div>
+
+                <hr style="margin: 3rem auto; border: 0; border-top: 1px solid var(--glass-border); width: 80%;">
+
+                <!-- New: Our Branches Section -->
+                <div class="section-title" style="margin-bottom: 2rem;">
+                    <h2>Our Branches</h2>
+                </div>
+                <div style="display: flex; gap: 2rem; justify-content: center; flex-wrap: wrap;">
+                    <div
+                        style="flex: 1; min-width: 250px; max-width: 400px; padding: 2rem; background: var(--bg-light); border: 1px solid var(--glass-border); border-radius: 12px; text-align: center; box-shadow: 0 4px 15px rgba(0,0,0,0.05);">
+                        <h3 style="color: var(--accent); margin-bottom: 1rem; font-size: 1.5rem;">Branch 1</h3>
+                        <span
+                            style="color: var(--accent); font-weight: bold; font-size: 1.2rem; margin-bottom: 0.5rem; display: block;">IB
+                            DISTRIBUTION</span>
+                        <p style="color: var(--text-muted);">Located at Landhi near TCP Godam, Karachi.</p>
+                    </div>
+                    <div
+                        style="flex: 1; min-width: 250px; max-width: 400px; padding: 2rem; background: var(--bg-light); border: 1px solid var(--glass-border); border-radius: 12px; text-align: center; box-shadow: 0 4px 15px rgba(0,0,0,0.05);">
+                        <h3 style="color: var(--accent); margin-bottom: 1rem; font-size: 1.5rem;">Branch 2</h3>
+                        <p
+                            style="color: var(--text-dark); font-weight: bold; font-size: 1.2rem; margin-bottom: 0.5rem;">
+                            IB 2</p>
+                        <p style="color: var(--text-muted);">Located in Korangi Area, Karachi.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Brands Section -->
+            <section class="brands-section" id="brands">
+                <div class="section-title">
+                    <h2>Official Distributor for Leading Brands</h2>
+                    <p>The Brands Your Customers Love, Ready to Ship</p>
+                </div>
+
+                <div class="brands-grid">
+                    <!-- Coca Cola Card -->
+                    <div class="brand-card shadow-glass delay-1 fade-up">
+                        <div class="brand-image" style="background: white; padding: 2rem;">
+                            <img src="images/coca_cola.png" alt="Coca Cola Products" style="object-fit: contain;">
+                        </div>
+                        <div class="brand-info">
+                            <h3>Coca Cola</h3>
+                            <p>Complete range of Coca Cola beverages at unbeatable wholesale prices. Energize your
+                                retail shelves.</p>
+                            <span class="wholesale-tag">Wholesale Rates Apply</span>
+                        </div>
+                    </div>
+
+                    <!-- Qarshi Card -->
+                    <div class="brand-card shadow-glass delay-2 fade-up">
+                        <div class="brand-image" style="background: white; padding: 2rem;">
+                            <img src="images/qarshi.png" alt="Qarshi Products" style="object-fit: contain;">
+                        </div>
+                        <div class="brand-info">
+                            <h3>Qarshi</h3>
+                            <p>Premium natural products, syrups, and health supplements from Qarshi. Authentic and
+                                guaranteed.</p>
+                            <span class="wholesale-tag">Wholesale Rates Apply</span>
+                        </div>
+                    </div>
+
+                    <!-- Santex Card -->
+                    <div class="brand-card shadow-glass delay-3 fade-up">
+                        <div class="brand-image" style="background: white; padding: 2rem;">
+                            <img src="images/santex.png" alt="Santex Products" style="object-fit: contain;">
+                        </div>
+                        <div class="brand-info">
+                            <h3>Santex</h3>
+                            <p>High-quality hygiene and personal care products from Santex. Essential for every
+                                household.</p>
+                            <span class="wholesale-tag">Wholesale Rates Apply</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- Page 2: Products Page -->
+        <div id="page-products" class="page-section" style="display: none; padding-top: 100px;">
+            <div class="section-title">
+                <h2>Wholesale Product Catalog</h2>
+                <p>Browse by brand and product type, and place your bulk orders</p>
+            </div>
+
+            <!-- Category Filter Tabs -->
+            <div class="category-tabs"
+                style="display: flex; justify-content: center; gap: 1rem; margin-bottom: 3rem; flex-wrap: wrap;">
+                <button class="tab-btn active">All Brands</button>
+                <button class="tab-btn">Coca-Cola</button>
+                <button class="tab-btn">Qarshi</button>
+                <button class="tab-btn">Santex</button>
+                <span style="color: var(--glass-border); padding: 0.5rem;">|</span>
+                <button class="tab-btn" style="border-style: dashed;">Beverages</button>
+                <button class="tab-btn" style="border-style: dashed;">Health & Syrups</button>
+                <button class="tab-btn" style="border-style: dashed;">Hygiene</button>
+            </div>
+
+            <div class="brands-grid" style="padding: 0 5%;">
+                <!-- Product Card 1: Coca Cola -->
+                <div class="brand-card shadow-glass">
+                    <div class="brand-image" style="background: white; padding: 2rem; height: 200px;">
+                        <img src="images/coca_cola.png" alt="Coca Cola 1.5L" style="object-fit: contain; height: 100%;">
+                    </div>
+                    <div class="brand-info">
+                        <span class="stock-status in-stock"
+                            style="color: #22c55e; font-size: 0.8rem; font-weight: bold;">● In Stock</span>
+                        <h3 style="margin-top: 0.5rem; font-size: 1.4rem;">Coca-Cola 1.5L PET</h3>
+                        <p style="margin-bottom: 0.5rem;">Classic refreshing carbonated beverage. Best served chilled.
+                        </p>
+                        <ul style="list-style: none; margin-bottom: 1rem; font-size: 0.9rem; color: #cbd5e1;">
+                            <li><strong>Carton Size:</strong> 6 Bottles</li>
+                            <li><strong>MOQ (Min Order):</strong> 10 Cartons</li>
+                            <li><strong>Unit Price:</strong> Rs. 200 / Bottle</li>
+                            <li style="color: var(--accent); font-weight: bold; margin-top: 0.3rem;">Carton Price: Rs.
+                                1,200</li>
+                        </ul>
+                        <button class="cta-button primary" style="width: 100%; padding: 0.8rem;">Add to Cart</button>
+                    </div>
+                </div>
+
+                <!-- Product Card 2: Qarshi -->
+                <div class="brand-card shadow-glass">
+                    <div class="brand-image" style="background: white; padding: 2rem; height: 200px;">
+                        <img src="images/qarshi.png" alt="Jam-e-Shirin" style="object-fit: contain; height: 100%;">
+                    </div>
+                    <div class="brand-info">
+                        <span class="stock-status in-stock"
+                            style="color: #22c55e; font-size: 0.8rem; font-weight: bold;">● In Stock</span>
+                        <h3 style="margin-top: 0.5rem; font-size: 1.4rem;">Jam-e-Shirin 800ml</h3>
+                        <p style="margin-bottom: 0.5rem;">Refreshing herbal syrup, perfect for all seasons.</p>
+                        <ul style="list-style: none; margin-bottom: 1rem; font-size: 0.9rem; color: #cbd5e1;">
+                            <li><strong>Carton Size:</strong> 12 Bottles</li>
+                            <li><strong>MOQ (Min Order):</strong> 5 Cartons</li>
+                            <li><strong>Unit Price:</strong> Rs. 450 / Bottle</li>
+                            <li style="color: var(--accent); font-weight: bold; margin-top: 0.3rem;">Carton Price: Rs.
+                                5,400</li>
+                        </ul>
+                        <button class="cta-button primary" style="width: 100%; padding: 0.8rem;">Add to Cart</button>
+                    </div>
+                </div>
+
+                <!-- Product Card 3: Santex -->
+                <div class="brand-card shadow-glass">
+                    <div class="brand-image" style="background: white; padding: 2rem; height: 200px;">
+                        <img src="images/santex.png" alt="Santex Hygiene" style="object-fit: contain; height: 100%;">
+                    </div>
+                    <div class="brand-info">
+                        <span class="stock-status out-of-stock"
+                            style="color: #f02525; font-size: 0.8rem; font-weight: bold;">● Out of Stock</span>
+                        <h3 style="margin-top: 0.5rem; font-size: 1.4rem;">Butterfly Pads (Large)</h3>
+                        <p style="margin-bottom: 0.5rem;">Premium feminine hygiene products.</p>
+                        <ul style="list-style: none; margin-bottom: 1rem; font-size: 0.9rem; color: #cbd5e1;">
+                            <li><strong>Carton Size:</strong> 24 Packs</li>
+                            <li><strong>MOQ (Min Order):</strong> 2 Cartons</li>
+                            <li><strong>Unit Price:</strong> Rs. 150 / Pack</li>
+                            <li style="color: var(--accent); font-weight: bold; margin-top: 0.3rem;">Carton Price: Rs.
+                                3,600</li>
+                        </ul>
+                        <button class="cta-button secondary"
+                            style="width: 100%; padding: 0.8rem; opacity: 0.5; cursor: not-allowed;">Out of
+                            Stock</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Page 3: Retailer Registration & Login -->
+        <div id="page-register" class="page-section" style="display: none; padding-top: 100px; padding-bottom: 5rem;">
+            <div class="auth-container shadow-glass"
+                style="max-width: 600px; margin: 0 auto; padding: 3rem; border-radius: 20px;">
+                <div class="section-title" style="margin-bottom: 2rem;">
+                    <h2 style="font-size: 2rem;">Retailer Portal</h2>
+                    <p>Register your business for wholesale approval or login.</p>
+                </div>
+
+                <div class="auth-tabs"
+                    style="display: flex; border-bottom: 1px solid var(--glass-border); margin-bottom: 2rem;">
+                    <button class="auth-tab"
+                        onclick="document.getElementById('login-form').style.display='block'; document.getElementById('register-form').style.display='none'; this.classList.add('active'); this.nextElementSibling.classList.remove('active');"
+                        style="flex: 1; padding: 1rem; background: transparent; border: none; color: #94a3b8; cursor: pointer;">Login</button>
+                    <button class="auth-tab active"
+                        onclick="document.getElementById('register-form').style.display='block'; document.getElementById('login-form').style.display='none'; this.classList.add('active'); this.previousElementSibling.classList.remove('active');"
+                        style="flex: 1; padding: 1rem; background: transparent; border: none; color: white; cursor: pointer; border-bottom: 2px solid var(--accent); font-weight: bold;">Register
+                        Shop</button>
+                </div>
+
+                <!-- Login Form -->
+                <form id="login-form" style="display: none;">
+                    <div class="form-group" style="margin-bottom: 1.5rem;">
+                        <label style="display: block; margin-bottom: 0.5rem;">Email or Phone</label>
+                        <input type="text" placeholder="Enter email or phone number"
+                            style="width: 100%; padding: 1rem; border-radius: 8px; border: 1px solid var(--glass-border); background: rgba(255,255,255,0.05); color: white;">
+                    </div>
+                    <div class="form-group" style="margin-bottom: 2rem;">
+                        <label style="display: block; margin-bottom: 0.5rem;">Password</label>
+                        <input type="password" placeholder="Enter password"
+                            style="width: 100%; padding: 1rem; border-radius: 8px; border: 1px solid var(--glass-border); background: rgba(255,255,255,0.05); color: white;">
+                    </div>
+                    <button type="submit" class="cta-button primary" style="width: 100%;"
+                        onclick="event.preventDefault(); showPage('page-dashboard')">Login to Dashboard</button>
+                </form>
+
+                <!-- Registration Form -->
+                <form id="register-form" style="display: block;">
+                    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-bottom: 1.5rem;">
+                        <div class="form-group">
+                            <label style="display: block; margin-bottom: 0.5rem;">Shop/Business Name *</label>
+                            <input type="text" placeholder="e.g. Al-Madina Mart" required
+                                style="width: 100%; padding: 0.8rem; border-radius: 8px; border: 1px solid var(--glass-border); background: rgba(255,255,255,0.05); color: white;">
+                        </div>
+                        <div class="form-group">
+                            <label style="display: block; margin-bottom: 0.5rem;">Owner Name *</label>
+                            <input type="text" placeholder="Full Name" required
+                                style="width: 100%; padding: 0.8rem; border-radius: 8px; border: 1px solid var(--glass-border); background: rgba(255,255,255,0.05); color: white;">
+                        </div>
+                    </div>
+
+                    <div class="form-group" style="margin-bottom: 1.5rem;">
+                        <label style="display: block; margin-bottom: 0.5rem;">Shop Address *</label>
+                        <input type="text" placeholder="Complete physical address for delivery" required
+                            style="width: 100%; padding: 0.8rem; border-radius: 8px; border: 1px solid var(--glass-border); background: rgba(255,255,255,0.05); color: white;">
+                    </div>
+
+                    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-bottom: 1.5rem;">
+                        <div class="form-group">
+                            <label style="display: block; margin-bottom: 0.5rem;">Contact Number *</label>
+                            <input type="tel" placeholder="03XX-XXXXXXX" required
+                                style="width: 100%; padding: 0.8rem; border-radius: 8px; border: 1px solid var(--glass-border); background: rgba(255,255,255,0.05); color: white;">
+                        </div>
+                        <div class="form-group">
+                            <label style="display: block; margin-bottom: 0.5rem;">Email Address</label>
+                            <input type="email" placeholder="Optional"
+                                style="width: 100%; padding: 0.8rem; border-radius: 8px; border: 1px solid var(--glass-border); background: rgba(255,255,255,0.05); color: white;">
+                        </div>
+                    </div>
+
+                    <div class="form-group" style="margin-bottom: 2rem;">
+                        <label style="display: block; margin-bottom: 0.5rem;">Business License / NTN / Tax ID *</label>
+                        <input type="text" placeholder="For wholesale verification" required
+                            style="width: 100%; padding: 0.8rem; border-radius: 8px; border: 1px solid var(--glass-border); background: rgba(255,255,255,0.05); color: white;">
+                        <p style="font-size: 0.8rem; color: #94a3b8; margin-top: 0.5rem;">We require a Tax ID/License to
+                            approve wholesale accounts.</p>
+                    </div>
+
+                    <button type="submit" class="cta-button primary" style="width: 100%;"
+                        onclick="event.preventDefault(); alert('Registration submitted for approval! We will contact you within 24 hours.');">Submit
+                        Application</button>
+                </form>
+            </div>
+        </div>
+
+        <!-- Page 4: Retailer Dashboard -->
+        <div id="page-dashboard" class="page-section" style="display: none; padding-top: 100px;">
+            <div style="padding: 0 5%;">
+                <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 2rem;">
+                    <h2>Welcome back, <span style="color: var(--accent);">Al-Madina Mart</span></h2>
+                    <button class="cta-button secondary" style="padding: 0.5rem 1rem;"
+                        onclick="showPage('page-home')">Logout</button>
+                </div>
+
+                <div class="dashboard-grid" style="display: grid; grid-template-columns: 250px 1fr; gap: 2rem;">
+                    <!-- Sidebar -->
+                    <div class="dashboard-sidebar shadow-glass"
+                        style="padding: 2rem; border-radius: 15px; height: fit-content;">
+                        <ul style="list-style: none;">
+                            <li style="margin-bottom: 1rem;"><a href="#"
+                                    style="color: var(--accent); text-decoration: none; font-weight: bold;">Overview &
+                                    Ordering System</a></li>
+                            <li style="margin-bottom: 1rem;"><a href="#"
+                                    style="color: white; text-decoration: none;">Order History</a></li>
+                            <li style="margin-bottom: 1rem;"><a href="#"
+                                    style="color: white; text-decoration: none;">Order Tracking</a></li>
+                            <li style="margin-bottom: 1rem;"><a href="#"
+                                    style="color: white; text-decoration: none;">Invoices (PDFs)</a></li>
+                            <li><a href="#" style="color: white; text-decoration: none;">Account Management</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Main Dashboard Content -->
+                    <div class="dashboard-content">
+                        <!-- Stats -->
+                        <div
+                            style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin-bottom: 2rem;">
+                            <div class="shadow-glass" style="padding: 1.5rem; border-radius: 10px;">
+                                <h4 style="color: #94a3b8;">Active Orders</h4>
+                                <p style="font-size: 2rem; font-weight: bold; color: var(--accent);">2</p>
+                            </div>
+                            <div class="shadow-glass" style="padding: 1.5rem; border-radius: 10px;">
+                                <h4 style="color: #94a3b8;">Total Spent (YTD)</h4>
+                                <p style="font-size: 2rem; font-weight: bold; color: white;">Rs. 450,000</p>
+                            </div>
+                            <div class="shadow-glass" style="padding: 1.5rem; border-radius: 10px;">
+                                <h4 style="color: #94a3b8;">Account Manager</h4>
+                                <p style="font-size: 1.2rem; font-weight: bold; color: white; margin-top: 0.5rem;">Zaid
+                                    Ali</p>
+                            </div>
+                        </div>
+
+                        <!-- Recent Orders -->
+                        <div class="shadow-glass" style="padding: 2rem; border-radius: 15px;">
+                            <h3 style="margin-bottom: 1.5rem;">Order History & Tracking</h3>
+                            <table style="width: 100%; text-align: left; border-collapse: collapse;">
+                                <thead>
+                                    <tr style="border-bottom: 1px solid var(--glass-border);">
+                                        <th style="padding: 1rem 0; color: #94a3b8;">Order ID</th>
+                                        <th style="padding: 1rem 0; color: #94a3b8;">Date</th>
+                                        <th style="padding: 1rem 0; color: #94a3b8;">Status</th>
+                                        <th style="padding: 1rem 0; color: #94a3b8;">Total</th>
+                                        <th style="padding: 1rem 0; color: #94a3b8;">Action</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr style="border-bottom: 1px solid var(--glass-border);">
+                                        <td style="padding: 1rem 0;">#ORD-2026-092</td>
+                                        <td>Mar 01, 2026</td>
+                                        <td><span
+                                                style="background: rgba(59, 130, 246, 0.2); color: #60a5fa; padding: 0.3rem 0.8rem; border-radius: 20px; font-size: 0.8rem;">Shipped</span>
+                                        </td>
+                                        <td>Rs. 45,200</td>
+                                        <td><a href="#"
+                                                style="color: var(--accent); text-decoration: none; font-size: 0.9rem;">Track
+                                                | PDF</a></td>
+                                    </tr>
+                                    <tr style="border-bottom: 1px solid var(--glass-border);">
+                                        <td style="padding: 1rem 0;">#ORD-2026-091</td>
+                                        <td>Feb 25, 2026</td>
+                                        <td><span
+                                                style="background: rgba(34, 197, 94, 0.2); color: #4ade80; padding: 0.3rem 0.8rem; border-radius: 20px; font-size: 0.8rem;">Delivered</span>
+                                        </td>
+                                        <td>Rs. 32,000</td>
+                                        <td><a href="#"
+                                                style="color: var(--accent); text-decoration: none; font-size: 0.9rem;">View
+                                                | PDF</a></td>
+                                    </tr>
+                                    <tr style="border-bottom: 1px solid var(--glass-border);">
+                                        <td style="padding: 1rem 0;">#ORD-2026-093</td>
+                                        <td>Mar 03, 2026</td>
+                                        <td><span
+                                                style="background: rgba(245, 158, 11, 0.2); color: #fbbf24; padding: 0.3rem 0.8rem; border-radius: 20px; font-size: 0.8rem;">Pending
+                                                Approval</span></td>
+                                        <td>Rs. 18,500</td>
+                                        <td><a href="#"
+                                                style="color: var(--accent); text-decoration: none; font-size: 0.9rem;">View
+                                                | Cancel</a></td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Link to Admin Panel (For demo purposes only) -->
+            <div style="text-align: center; margin-top: 3rem;">
+                <a href="#admin" onclick="showPage('page-admin')" style="color: #64748b; font-size: 0.8rem;">Go to Admin
+                    Panel -></a>
+            </div>
+        </div>
+
+        <!-- Admin Panel Placeholder -->
+        <div id="page-admin" class="page-section" style="display: none; padding-top: 100px; padding-bottom: 5rem;">
+            <div style="padding: 0 5%;">
+                <h2 style="margin-bottom: 2rem; color: #f02525;">Admin Core (IB Distribution)</h2>
+                <div class="dashboard-grid" style="display: grid; grid-template-columns: 250px 1fr; gap: 2rem;">
+
+                    <div class="dashboard-sidebar shadow-glass"
+                        style="padding: 2rem; border-radius: 15px; height: fit-content; border: 1px solid rgba(240, 37, 37, 0.3);">
+                        <ul style="list-style: none;">
+                            <li style="margin-bottom: 1rem;"><a href="#"
+                                    style="color: var(--accent); text-decoration: none; font-weight: bold;">Sales
+                                    Analytics</a></li>
+                            <li style="margin-bottom: 1rem;"><a href="#"
+                                    style="color: white; text-decoration: none;">Product Management</a></li>
+                            <li style="margin-bottom: 1rem;"><a href="#"
+                                    style="color: white; text-decoration: none;">Stock / Inventory Mgmt</a></li>
+                            <li style="margin-bottom: 1rem;"><a href="#"
+                                    style="color: white; text-decoration: none;">Order Management</a></li>
+                            <li><a href="#" style="color: white; text-decoration: none;">Retailer Approvals</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="dashboard-content">
+                        <!-- Admin Mini-Stats -->
+                        <div
+                            style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; margin-bottom: 2rem;">
+                            <div class="shadow-glass"
+                                style="padding: 1rem; border-radius: 10px; border: 1px solid rgba(59, 130, 246, 0.3);">
+                                <h4 style="color: #94a3b8; font-size: 0.9rem;">Total Sales (Monthly)</h4>
+                                <p style="font-size: 1.5rem; font-weight: bold; color: white;">Rs. 2.4M</p>
+                            </div>
+                            <div class="shadow-glass"
+                                style="padding: 1rem; border-radius: 10px; border: 1px solid rgba(245, 158, 11, 0.3);">
+                                <h4 style="color: #94a3b8; font-size: 0.9rem;">Pending Orders</h4>
+                                <p style="font-size: 1.5rem; font-weight: bold; color: white;">14</p>
+                            </div>
+                            <div class="shadow-glass"
+                                style="padding: 1rem; border-radius: 10px; border: 1px solid rgba(34, 197, 94, 0.3);">
+                                <h4 style="color: #94a3b8; font-size: 0.9rem;">Retailers</h4>
+                                <p style="font-size: 1.5rem; font-weight: bold; color: white;">342</p>
+                            </div>
+                            <div class="shadow-glass"
+                                style="padding: 1rem; border-radius: 10px; border: 1px solid rgba(240, 37, 37, 0.3);">
+                                <h4 style="color: #94a3b8; font-size: 0.9rem;">Low Stock Items</h4>
+                                <p style="font-size: 1.5rem; font-weight: bold; color: #f02525;">8</p>
+                            </div>
+                        </div>
+
+                        <!-- Dynamic Content Placeholder -->
+                        <div class="shadow-glass"
+                            style="padding: 2rem; border-radius: 15px; border: 1px solid rgba(240, 37, 37, 0.3);">
+                            <h3 style="margin-bottom: 1rem;">Sales Analytics Dashboard</h3>
+                            <p style="color: #94a3b8; margin-bottom: 2rem;">Visual reports: Sales trends
+                                (daily/weekly/monthly), top-selling products, and performance by brand/retailer.</p>
+
+                            <div
+                                style="height: 300px; background: rgba(0,0,0,0.2); border-radius: 10px; display: flex; align-items: center; justify-content: center; color: #64748b; border: 1px dashed rgba(255,255,255,0.1);">
+                                [ Interactive Charts & Graphs Will Render Here ]
+                            </div>
+
+                            <div style="display: flex; gap: 1rem; margin-top: 1rem;">
+                                <button class="cta-button secondary" style="padding: 0.5rem 1rem; flex: 1;">Edit
+                                    Products Database</button>
+                                <button class="cta-button secondary" style="padding: 0.5rem 1rem; flex: 1;">Update
+                                    Inventory Levels</button>
+                                <button class="cta-button secondary" style="padding: 0.5rem 1rem; flex: 1;">Approve New
+                                    Retailers (3 Pending)</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <!-- Page 5: Contact Footer (Visible on all pages at bottom) -->
+    <footer id="contact" style="margin-top: 5rem;">
+        <div class="footer-content fade-up" style="display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 3rem;">
+            <div class="footer-brand">
+                <h2><span>IB DISTRIBUTION</span></h2>
+                <p>Delivering excellence, wholesale.</p>
+                <div style="margin-top: 2rem;">
+                    <a href="https://wa.me/923332192075" target="_blank" class="cta-button primary"
+                        style="background: #25D366; display: inline-flex; align-items: center; gap: 10px; padding: 0.8rem 1.5rem; text-decoration: none; color: white; border-radius: 30px; font-weight: bold; box-shadow: 0 4px 15px rgba(37, 211, 102, 0.3);">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z" />
+                        </svg>
+                        Click to Chat on WhatsApp
+                    </a>
+                </div>
+            </div>
+            <div class="footer-contact">
+                <h3>Contact Us</h3>
+                <p>📧 Email: ibdn@gmail.com</p>
+                <p>📞 Direct Owner: <strong>+92 333 2192075</strong></p>
+            </div>
+            <div class="footer-social" style="width: 100%; height: 200px; border-radius: 10px; overflow: hidden;">
+                <!-- Embedded Google Map -->
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14470.970105315357!2d67.06733230485542!3d24.940026261545938!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3eb33f44eecb6d61%3A0xe142bd01d67bc824!2sKarachi%2C%20Karachi%20City%2C%20Sindh!5e0!3m2!1sen!2sPK!4v1709495441584!5m2!1sen!2sPK"
+                    width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 IB Distribution. Founded by Muhammad Bashir Khan. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
